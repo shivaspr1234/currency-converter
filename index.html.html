@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currency Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <div class="card">
+        <h2>💱 Currency Converter</h2>
+
+        <input type="number" id="amount" placeholder="Enter Amount" value="1">
+
+        <div class="row">
+            <select id="fromCurrency"></select>
+
+            <button id="swapBtn">⇄</button>
+
+            <select id="toCurrency"></select>
+        </div>
+
+        <button onclick="convertCurrency()" class="convert-btn">
+            Convert Currency
+        </button>
+
+        <div id="result"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
